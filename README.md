@@ -1,6 +1,6 @@
 # FireDesk
 
-A free, local-first new tab and home page for **Firefox on Linux**. Organize bookmarks, tasks, notes and widgets across separate workspaces. Your dashboard lives in your Firefox profile.
+A free, local-first new tab and home page for **desktop Firefox**. Organize bookmarks, tasks, notes and widgets across separate workspaces. Your dashboard lives in your Firefox profile.
 
 [Download the latest release](https://github.com/drugoi99/FireDesk/releases/latest) · [Version history](https://github.com/drugoi99/FireDesk/releases)
 
@@ -8,7 +8,9 @@ A free, local-first new tab and home page for **Firefox on Linux**. Organize boo
 
 ## Install
 
-1. Use Firefox 140 or later on Linux. Open [Releases](https://github.com/drugoi99/FireDesk/releases/latest) and download **one** of the Mozilla-signed XPI files.
+FireDesk uses the same signed XPI across desktop operating systems. We tested the release on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
+
+1. Use desktop Firefox 140 or later. Open [Releases](https://github.com/drugoi99/FireDesk/releases/latest) and download **one** of the Mozilla-signed XPI files.
 2. Open `about:addons`, click the gear and select **Install Add-on From File…**. Choose the XPI and confirm.
 3. Open a new tab. If Firefox asks, keep the change to your new tab and home page. To change the interface language, open **Settings → Language**.
 
@@ -17,6 +19,8 @@ A free, local-first new tab and home page for **Firefox on Linux**. Organize boo
 | `FireDesk-<version>.xpi` | Recommended. Checks for new releases daily. You decide when to download and install them. |
 | `FireDesk-<version>-auto.xpi` | Firefox checks for and installs signed updates according to your preferences in `about:addons`. The extra `.1` in the installed version identifies this build. |
 | `FireDesk-<version>-Firefox-Linux.zip` | Standard XPI with a Linux installation guide. Extract the ZIP before installation. |
+
+On Windows 10 and 11 you can also download `FireDesk-<version>-Firefox-Windows.zip`. Use **Extract All** and follow the English or Russian guide inside. The Windows ZIP includes the same standard signed XPI. Its SHA-256 checksum is provided in the matching `.sha256` file.
 
 Both builds use the same extension ID. When upgrading, install the new version over the old one in the same profile. Before removing the extension or moving to a new profile, use **Settings → Export JSON** to save your dashboard. Keep backups private.
 
