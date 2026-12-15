@@ -1,0 +1,45 @@
+# FireDesk
+
+A free, local-first new tab and home page for **Firefox on Linux**. Organize bookmarks, tasks, notes and widgets across separate workspaces. Your dashboard lives in your Firefox profile.
+
+[Download the latest release](https://github.com/drugoi99/FireDesk/releases/latest) · [Version history](https://github.com/drugoi99/FireDesk/releases)
+
+![FireDesk desktop with shortcuts, tasks and a calendar](screenshots/desktop.png)
+
+## Install
+
+1. Use Firefox 140 or later on Linux. Open [Releases](https://github.com/drugoi99/FireDesk/releases/latest) and download **one** of the Mozilla-signed XPI files.
+2. Open `about:addons`, click the gear and select **Install Add-on From File…**. Choose the XPI and confirm.
+3. Open a new tab. If Firefox asks, keep the change to your new tab and home page. To change the interface language, open **Settings → Language**.
+
+| Package | Update behavior |
+| --- | --- |
+| `FireDesk-<version>.xpi` | Recommended. Checks for new releases daily. You decide when to download and install them. |
+| `FireDesk-<version>-auto.xpi` | Firefox checks for and installs signed updates according to your preferences in `about:addons`. The extra `.1` in the installed version identifies this build. |
+| `FireDesk-<version>-Firefox-Linux.zip` | Standard XPI with a Linux installation guide. Extract the ZIP before installation. |
+
+Both builds use the same extension ID. When upgrading, install the new version over the old one in the same profile. Before removing the extension or moving to a new profile, use **Settings → Export JSON** to save your dashboard. Keep backups private.
+
+## Make it yours
+
+- Switch between workspaces, rearrange widgets and choose a centered, expanding or full-width layout.
+- Add bookmarks, search the web, take notes, manage tasks and calendar entries or check weather in several cities.
+- Use a focus timer, countdown, world clocks, calculator, habit tracker, Kanban board, photo frame, saved tab sessions, RSS reader and currency converter.
+- Choose one of five presets or combine your own wallpaper with gradients, widget colors, blur and clock styles. Save your favorite combinations.
+- Choose from English, Russian, German, Spanish, French, Portuguese, Chinese, Japanese, Hindi and Arabic.
+
+![FireDesk with the Flame preset](screenshots/flame.png)
+
+## Updates and privacy
+
+No FireDesk account is needed. The dashboard uses a local SQLite database. Saved links, tasks, notes and calendar entries work offline. Fonts and the default wallpaper are bundled.
+
+In the standard build, open **Settings → Updates** to check manually, change the interval, turn off automatic checks or hide notifications. A flame next to Settings announces a new release. You can open the release page, snooze the reminder for a day or skip that version. Checks request public release metadata from GitHub without sending your desktop contents or installed version. GitHub receives ordinary network information such as your IP address. In the automatic build, Firefox retrieves the update manifest and signed packages from GitHub.
+
+Web searches use the selected Firefox search provider. Firefox bookmark access and tab access are optional. Weather uses [Open-Meteo](https://open-meteo.com/) with the names and coordinates of cities you select. Currency conversion requests rates from [Frankfurter](https://frankfurter.dev/). Feed requests go to sites you approve. A JSON export may contain private links, session URLs, notes and images.
+
+## About this repository
+
+This repository hosts signed releases, documentation, screenshots and [third-party notices](licenses/). GitHub’s automatically generated source archives contain these public files. To install FireDesk, use an XPI from the release assets. SHA-256 checksums are included with each release.
+
+FireDesk is an independent project. Mozilla, Firefox and other service names and logos belong to their respective owners. Signing by Mozilla does not imply endorsement.
