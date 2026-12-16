@@ -8,7 +8,7 @@ A free, local-first new tab and home page for **desktop Firefox**. Organize book
 
 ## Install
 
-FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.1.1 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
+FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.2.0 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
 
 1. Use desktop Firefox 140 or later. Open [Releases](https://github.com/drugoi99/FireDesk/releases/latest) and download **one** of the Mozilla-signed XPI files.
 2. Open `about:addons`, click the gear and select **Install Add-on From File…**. Choose the XPI and confirm.
@@ -26,6 +26,10 @@ Both builds use the same extension ID. When upgrading, install the new version o
 
 ## Make it yours
 
+- Choose which desktop elements and individual widgets are visible in **Settings → What to show**. Set a shared widget color or keep separate colors.
+- Browse nested Firefox bookmark folders via **Settings → All bookmarks**. Use **History** in the top bar to find a page or clear visits. Deleting a page removes all visits to its URL from Firefox after confirmation.
+- Open a widget’s **…** menu to adjust photo framing, configure RSS feeds or convert currencies. Refresh a feed and save to display available cover thumbnails.
+
 - Switch between workspaces, rearrange widgets and choose a centered, expanding or full-width layout.
 - Add bookmarks, search the web, take notes, manage tasks and calendar entries or check weather in several cities.
 - Use a focus timer, countdown, world clocks, calculator, habit tracker, Kanban board, photo frame, saved tab sessions, RSS reader and currency converter.
@@ -40,7 +44,7 @@ No FireDesk account is needed. FireDesk stores its SQLite dashboard and update p
 
 In the standard build, open **Settings → Updates** to check manually, change the interval, turn off automatic checks or hide notifications. A flame next to Settings announces a new release. You can open the release page, snooze the reminder for a day or skip that version. Checks request public release metadata from GitHub without sending your desktop contents or installed version. GitHub receives ordinary network information such as your IP address. In the automatic build, Firefox retrieves the update manifest and signed packages from GitHub.
 
-Choose a Firefox search provider or Yandex from the icon next to the search field. If Yandex is missing from Firefox, choosing it and submitting a query opens yandex.ru directly. Firefox bookmark access and tab access are optional. Weather uses [Open-Meteo](https://open-meteo.com/) with the names and coordinates of cities you select. Currency conversion requests rates from [Frankfurter](https://frankfurter.dev/). Feed requests go to sites you approve. A JSON export may contain private links, session URLs, notes and images.
+Choose a Firefox search provider or Yandex from the icon next to the search field. If Yandex is missing from Firefox, choosing it and submitting a query opens yandex.ru directly. Firefox bookmark, history and tab access are optional. Browsing history is read only when the panel is open and is excluded from FireDesk backups. Weather uses [Open-Meteo](https://open-meteo.com/) with the names and coordinates of cities you select. Currency conversion requests rates from [Frankfurter](https://frankfurter.dev/). When you add or refresh a feed, FireDesk requests the feed you select and may fetch cover images from other HTTPS hosts without cookies or a referrer. Thumbnails are saved with the headlines. A JSON export may contain private links, session URLs, notes and images.
 
 ## About this repository
 
