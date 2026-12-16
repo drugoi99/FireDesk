@@ -8,7 +8,7 @@ A free, local-first new tab and home page for **desktop Firefox**. Organize book
 
 ## Install
 
-FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.3.3 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
+FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.4.0 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
 
 1. Use desktop Firefox 140 or later. Open [Releases](https://github.com/drugoi99/FireDesk/releases/latest) and download **one** of the Mozilla-signed XPI files.
 2. Open `about:addons`, click the gear and select **Install Add-on From File…**. Choose the XPI and confirm.
@@ -24,12 +24,26 @@ On Windows 10 and 11 you can also download `FireDesk-<version>-Firefox-Windows.z
 
 Both builds use the same extension ID. When upgrading, install the new version over the old one in the same profile. Before removing the extension or moving to a new profile, use **Settings → Export JSON** to save your dashboard. Keep backups private.
 
+## New in FireDesk 1.4.0
+
+Open **Game center** with the controller in the top bar. Hide it in **Settings → What to show**, or add the widget and pin a game in its menu. Crystals, Cascade, Snake, Sudoku, Mines, Solitaire and Merge work offline. The games load when you open the center. Game controls and rules are available in Russian and English. Other languages use English for instructions. The extension saves games, high scores, favorites and sound in your profile, separately from desktop backups. Progress in private windows lasts only until you close the game center.
+
+![FireDesk game center](screenshots/games.png)
+
+Use the eye button in **Add widget** to preview examples. Each widget can have a fixed position, a photo, gradient, border, shadow and custom icon. Additional widgets and settings load on demand.
+
+- A day planner can send one-time system notifications with your permission while Firefox is running. Notifications may display meeting details on the lock screen.
+- Sticky notes support basic Markdown. Read later stores tags and reading status. Unit conversion and QR generation work locally. QR input is temporary.
+- With permission, Firefox folders reflect live bookmark changes. Open tabs lets you switch, pin or close tabs in regular windows. Local activity counts page opens, link clicks and workspace switches over seven days without saving URLs. Removing the last activity widget clears the counts.
+- Weather includes hourly and seven-day forecasts. RSS and currency refresh intervals are optional and run while FireDesk is active. Importing JSON clears automatic refresh schedules, notification flags and Firefox folder selections.
+- The markets widget sends your chosen symbol and personal API key to [Twelve Data](https://twelvedata.com/terms) when you request prices. Use a plan that permits personal display. Only the symbol list is saved. The key and quotes stay in the open widget's memory.
+- Choosing Yandex or opening FireDesk with Yandex already selected automatically fetches a missing search icon from Wikimedia Commons. After verification the local copy works offline. You can retry from settings.
+
 ## Make it yours
 
 - Open **… → Widget appearance** to customize fonts, text size, background opacity, blur and corners. Hide the title and icon together for a compact layout.
 - Collapse, expand, duplicate or move widgets between workspaces. Pin a widget to share its contents while keeping a separate layout on each workspace.
 - Quick access and bookmark groups now show larger icons. If you clear site data from the shield on a FireDesk tab, the open tab restores cached icons across workspaces. Use **… → Refresh site icons** once for icons lost in older versions.
-- Choose **Yandex** in Settings and click **Get the Yandex icon from Wikimedia Commons** to save a personal copy for offline use.
 - Resize Quick access to fit more shortcuts per row. Hover over a shortened name to see it in full.
 - Adding links or copying bookmarks fetches site icons. Use **… → Refresh site icons** for links already in the widget. If a site is unavailable, the previous icon stays in place.
 - In Quick access, choose **+ → From Firefox bookmarks**, check links and click **Add selected**. Drag icons to rearrange them. **… → Clear all links** clears the group after confirmation and preserves your Firefox bookmarks and tabs.
@@ -51,7 +65,7 @@ No FireDesk account is needed. FireDesk stores its SQLite dashboard and update p
 
 In the standard build, open **Settings → Updates** to check manually, change the interval, turn off automatic checks or hide notifications. A flame next to Settings announces a new release. You can open the release page, snooze the reminder for a day or skip that version. Checks request public release metadata from GitHub without sending your desktop contents or installed version. GitHub receives ordinary network information such as your IP address. In the automatic build, Firefox retrieves the update manifest and signed packages from GitHub.
 
-Firefox may request access to the selected sites when you add links or refresh icons. Declining still saves the links. FireDesk checks each site's homepage for the largest available icon, then tries standard favicon paths if needed. Requests use HTTPS without cookies, a referrer or the saved page path and query. The site may point to a separate image host. When you open a shortcut with a missing icon, FireDesk retries after the page loads if access was already granted. The optional Yandex search icon is fetched only on request from upload.wikimedia.org without cookies or a referrer. Icons are cached locally and excluded from dashboard exports.
+Firefox may request access to the selected sites when you add links or refresh icons. Declining still saves the links. FireDesk checks each site's homepage for the largest available icon, then tries standard favicon paths if needed. Requests use HTTPS without cookies, a referrer or the saved page path and query. The site may point to a separate image host. When you open a shortcut with a missing icon, FireDesk retries after the page loads if access was already granted. When Yandex is selected and its search icon is missing, FireDesk fetches it automatically from upload.wikimedia.org without cookies, a referrer or search terms. Icons are cached locally and excluded from dashboard exports.
 
 Choose a Firefox search provider or Yandex from the icon next to the search field. If Yandex is missing from Firefox, choosing it and submitting a query opens yandex.ru directly. Firefox bookmark, history and tab access are optional. Browsing history is read only when the panel is open and is excluded from FireDesk backups. Weather uses [Open-Meteo](https://open-meteo.com/) with the names and coordinates of cities you select. Currency conversion requests rates from [Frankfurter](https://frankfurter.dev/). When you add or refresh a feed, FireDesk requests the feed you select and may fetch cover images from other HTTPS hosts without cookies or a referrer. Thumbnails are saved with the headlines. A JSON export may contain private links, session URLs, notes and images.
 
