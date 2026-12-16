@@ -8,7 +8,7 @@ A free, local-first new tab and home page for **desktop Firefox**. Organize book
 
 ## Install
 
-FireDesk uses the same signed XPI across desktop operating systems. We tested the release on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
+FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.1.1 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
 
 1. Use desktop Firefox 140 or later. Open [Releases](https://github.com/drugoi99/FireDesk/releases/latest) and download **one** of the Mozilla-signed XPI files.
 2. Open `about:addons`, click the gear and select **Install Add-on From File…**. Choose the XPI and confirm.
@@ -36,11 +36,11 @@ Both builds use the same extension ID. When upgrading, install the new version o
 
 ## Updates and privacy
 
-No FireDesk account is needed. The dashboard uses a local SQLite database. Saved links, tasks, notes and calendar entries work offline. Fonts and the default wallpaper are bundled.
+No FireDesk account is needed. FireDesk stores its SQLite dashboard and update preferences in Firefox extension storage and keeps a second local copy in IndexedDB. Existing data migrates automatically when you upgrade. If both copies are lost, restore an earlier JSON export. Saved links, tasks, notes and calendar entries work offline. Fonts and the default wallpaper are bundled.
 
 In the standard build, open **Settings → Updates** to check manually, change the interval, turn off automatic checks or hide notifications. A flame next to Settings announces a new release. You can open the release page, snooze the reminder for a day or skip that version. Checks request public release metadata from GitHub without sending your desktop contents or installed version. GitHub receives ordinary network information such as your IP address. In the automatic build, Firefox retrieves the update manifest and signed packages from GitHub.
 
-Web searches use the selected Firefox search provider. Firefox bookmark access and tab access are optional. Weather uses [Open-Meteo](https://open-meteo.com/) with the names and coordinates of cities you select. Currency conversion requests rates from [Frankfurter](https://frankfurter.dev/). Feed requests go to sites you approve. A JSON export may contain private links, session URLs, notes and images.
+Choose a Firefox search provider or Yandex from the icon next to the search field. If Yandex is missing from Firefox, choosing it and submitting a query opens yandex.ru directly. Firefox bookmark access and tab access are optional. Weather uses [Open-Meteo](https://open-meteo.com/) with the names and coordinates of cities you select. Currency conversion requests rates from [Frankfurter](https://frankfurter.dev/). Feed requests go to sites you approve. A JSON export may contain private links, session URLs, notes and images.
 
 ## About this repository
 
