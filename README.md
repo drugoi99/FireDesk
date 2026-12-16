@@ -8,7 +8,7 @@ A free, local-first new tab and home page for **desktop Firefox**. Organize book
 
 ## Install
 
-FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.3.2 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
+FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.3.3 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
 
 1. Use desktop Firefox 140 or later. Open [Releases](https://github.com/drugoi99/FireDesk/releases/latest) and download **one** of the Mozilla-signed XPI files.
 2. Open `about:addons`, click the gear and select **Install Add-on From File…**. Choose the XPI and confirm.
@@ -28,6 +28,8 @@ Both builds use the same extension ID. When upgrading, install the new version o
 
 - Open **… → Widget appearance** to customize fonts, text size, background opacity, blur and corners. Hide the title and icon together for a compact layout.
 - Collapse, expand, duplicate or move widgets between workspaces. Pin a widget to share its contents while keeping a separate layout on each workspace.
+- Quick access and bookmark groups now show larger icons. If you clear site data from the shield on a FireDesk tab, the open tab restores cached icons across workspaces. Use **… → Refresh site icons** once for icons lost in older versions.
+- Choose **Yandex** in Settings and click **Get the Yandex icon from Wikimedia Commons** to save a personal copy for offline use.
 - Resize Quick access to fit more shortcuts per row. Hover over a shortened name to see it in full.
 - Adding links or copying bookmarks fetches site icons. Use **… → Refresh site icons** for links already in the widget. If a site is unavailable, the previous icon stays in place.
 - In Quick access, choose **+ → From Firefox bookmarks**, check links and click **Add selected**. Drag icons to rearrange them. **… → Clear all links** clears the group after confirmation and preserves your Firefox bookmarks and tabs.
@@ -49,7 +51,7 @@ No FireDesk account is needed. FireDesk stores its SQLite dashboard and update p
 
 In the standard build, open **Settings → Updates** to check manually, change the interval, turn off automatic checks or hide notifications. A flame next to Settings announces a new release. You can open the release page, snooze the reminder for a day or skip that version. Checks request public release metadata from GitHub without sending your desktop contents or installed version. GitHub receives ordinary network information such as your IP address. In the automatic build, Firefox retrieves the update manifest and signed packages from GitHub.
 
-Firefox may request access to the selected sites when you add links or refresh icons. Declining still saves the links. FireDesk checks each site's homepage for the largest available icon, then tries standard favicon paths if needed. Requests use HTTPS without cookies, a referrer or the saved page path and query. The site may point to a separate image host. Icons are cached locally and excluded from dashboard exports.
+Firefox may request access to the selected sites when you add links or refresh icons. Declining still saves the links. FireDesk checks each site's homepage for the largest available icon, then tries standard favicon paths if needed. Requests use HTTPS without cookies, a referrer or the saved page path and query. The site may point to a separate image host. When you open a shortcut with a missing icon, FireDesk retries after the page loads if access was already granted. The optional Yandex search icon is fetched only on request from upload.wikimedia.org without cookies or a referrer. Icons are cached locally and excluded from dashboard exports.
 
 Choose a Firefox search provider or Yandex from the icon next to the search field. If Yandex is missing from Firefox, choosing it and submitting a query opens yandex.ru directly. Firefox bookmark, history and tab access are optional. Browsing history is read only when the panel is open and is excluded from FireDesk backups. Weather uses [Open-Meteo](https://open-meteo.com/) with the names and coordinates of cities you select. Currency conversion requests rates from [Frankfurter](https://frankfurter.dev/). When you add or refresh a feed, FireDesk requests the feed you select and may fetch cover images from other HTTPS hosts without cookies or a referrer. Thumbnails are saved with the headlines. A JSON export may contain private links, session URLs, notes and images.
 
