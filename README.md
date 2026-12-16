@@ -8,7 +8,7 @@ A free, local-first new tab and home page for **desktop Firefox**. Organize book
 
 ## Install
 
-FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.2.0 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
+FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.3.1 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
 
 1. Use desktop Firefox 140 or later. Open [Releases](https://github.com/drugoi99/FireDesk/releases/latest) and download **one** of the Mozilla-signed XPI files.
 2. Open `about:addons`, click the gear and select **Install Add-on From File…**. Choose the XPI and confirm.
@@ -26,10 +26,13 @@ Both builds use the same extension ID. When upgrading, install the new version o
 
 ## Make it yours
 
+- Open **… → Widget appearance** to customize fonts, text size, background opacity, blur and corners. Hide the title and icon together for a compact layout.
+- Collapse, expand, duplicate or move widgets between workspaces. Pin a widget to share its contents while keeping a separate layout on each workspace.
+- In Quick access, choose **+ → From Firefox bookmarks**, check links and click **Add selected**. Drag icons to rearrange them. **… → Clear all links** clears the group after confirmation and preserves your Firefox bookmarks and tabs.
+
 - Choose which desktop elements and individual widgets are visible in **Settings → What to show**. Set a shared widget color or keep separate colors.
 - Browse nested Firefox bookmark folders via **Settings → All bookmarks**. Use **History** in the top bar to find a page or clear visits. Deleting a page removes all visits to its URL from Firefox after confirmation.
 - Open a widget’s **…** menu to adjust photo framing, configure RSS feeds or convert currencies. Refresh a feed and save to display available cover thumbnails.
-
 - Switch between workspaces, rearrange widgets and choose a centered, expanding or full-width layout.
 - Add bookmarks, search the web, take notes, manage tasks and calendar entries or check weather in several cities.
 - Use a focus timer, countdown, world clocks, calculator, habit tracker, Kanban board, photo frame, saved tab sessions, RSS reader and currency converter.
@@ -40,7 +43,7 @@ Both builds use the same extension ID. When upgrading, install the new version o
 
 ## Updates and privacy
 
-No FireDesk account is needed. FireDesk stores its SQLite dashboard and update preferences in Firefox extension storage and keeps a second local copy in IndexedDB. Existing data migrates automatically when you upgrade. If both copies are lost, restore an earlier JSON export. Saved links, tasks, notes and calendar entries work offline. Fonts and the default wallpaper are bundled.
+No FireDesk account is needed. FireDesk stores its SQLite dashboard and update preferences in Firefox extension storage and keeps a second local copy in IndexedDB. Existing data migrates automatically when you upgrade. If you clear site data from the address bar on a FireDesk tab, the open tab can restore your desktop and update preferences from memory. If all copies are lost, restore an earlier JSON export. Saved links, tasks, notes and calendar entries work offline. Fonts and the default wallpaper are bundled.
 
 In the standard build, open **Settings → Updates** to check manually, change the interval, turn off automatic checks or hide notifications. A flame next to Settings announces a new release. You can open the release page, snooze the reminder for a day or skip that version. Checks request public release metadata from GitHub without sending your desktop contents or installed version. GitHub receives ordinary network information such as your IP address. In the automatic build, Firefox retrieves the update manifest and signed packages from GitHub.
 
