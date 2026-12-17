@@ -8,7 +8,7 @@ A free, local-first new tab and home page for **desktop Firefox**. Organize book
 
 ## Install
 
-FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.4.0 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
+FireDesk uses the same signed XPI across desktop operating systems. We tested version 1.5.0 on Linux and version 1.1.0 on Linux and Windows 10. Windows 11 and macOS have not been tested yet.
 
 1. Use desktop Firefox 140 or later. Open [Releases](https://github.com/drugoi99/FireDesk/releases/latest) and download **one** of the Mozilla-signed XPI files.
 2. Open `about:addons`, click the gear and select **Install Add-on From File…**. Choose the XPI and confirm.
@@ -24,7 +24,15 @@ On Windows 10 and 11 you can also download `FireDesk-<version>-Firefox-Windows.z
 
 Both builds use the same extension ID. When upgrading, install the new version over the old one in the same profile. Before removing the extension or moving to a new profile, use **Settings → Export JSON** to save your dashboard. Keep backups private.
 
-## New in FireDesk 1.4.0
+## New in FireDesk 1.5.0
+
+- **Bookmarks dock.** Add a dock on any screen edge. Use **+ → From Firefox toolbar → Copy all** to copy web links and nested folders. After copying, you can change or remove these links without affecting Firefox bookmarks. The next import adds missing entries. You can disable icon downloads before you copy.
+- **Drag and drop.** Drag a link from Quick access to the dock or Read later to create an independent copy. Drag within the same widget to rearrange items.
+- **Utilities.** Choose from 12 tools, including a currency converter, calculator, QR generator, password generator and timer. Drag tools into order, hide unused ones and choose a grid, tiles or a list. Icon sizes range from 32 to 64 pixels.
+- **Side widgets.** Place widgets to the left or right of the clock. When the window gets narrow, these widgets move below search.
+- **Widget styles.** Try frameless mode or choose your own picture, tint, transparency and borders. Set a shared color for the title, text, menu and field outlines. Apply the result to one widget, the current workspace or every workspace. Calendar and Kanban keep their settings buttons visible in frameless mode.
+
+## Game center and other widgets
 
 Open **Game center** with the controller in the top bar. Hide it in **Settings → What to show**, or add the widget and pin a game in its menu. Crystals, Cascade, Snake, Sudoku, Mines, Solitaire and Merge work offline. The games load when you open the center. Game controls and rules are available in Russian and English. Other languages use English for instructions. The extension saves games, high scores, favorites and sound in your profile, separately from desktop backups. Progress in private windows lasts only until you close the game center.
 
@@ -67,7 +75,7 @@ In the standard build, open **Settings → Updates** to check manually, change t
 
 Firefox may request access to the selected sites when you add links or refresh icons. Declining still saves the links. FireDesk checks each site's homepage for the largest available icon, then tries standard favicon paths if needed. Requests use HTTPS without cookies, a referrer or the saved page path and query. The site may point to a separate image host. When you open a shortcut with a missing icon, FireDesk retries after the page loads if access was already granted. When Yandex is selected and its search icon is missing, FireDesk fetches it automatically from upload.wikimedia.org without cookies, a referrer or search terms. Icons are cached locally and excluded from dashboard exports.
 
-Choose a Firefox search provider or Yandex from the icon next to the search field. If Yandex is missing from Firefox, choosing it and submitting a query opens yandex.ru directly. Firefox bookmark, history and tab access are optional. Browsing history is read only when the panel is open and is excluded from FireDesk backups. Weather uses [Open-Meteo](https://open-meteo.com/) with the names and coordinates of cities you select. Currency conversion requests rates from [Frankfurter](https://frankfurter.dev/). When you add or refresh a feed, FireDesk requests the feed you select and may fetch cover images from other HTTPS hosts without cookies or a referrer. Thumbnails are saved with the headlines. A JSON export may contain private links, session URLs, notes and images.
+Choose a Firefox search provider or Yandex from the icon next to the search field. If Yandex is missing from Firefox, choosing it and submitting a query opens yandex.ru directly. Firefox bookmark, history and tab access are optional. Browsing history is read only when the panel is open and is excluded from FireDesk backups. Weather uses [Open-Meteo](https://open-meteo.com/) with the names and coordinates of cities you select. The exchange rates widget uses [Frankfurter](https://frankfurter.dev/). The Utilities converter downloads a [daily rate table](https://github.com/fawazahmed0/exchange-api) through jsDelivr and keeps the last table for offline use. The amount and selected currencies stay local. When you add or refresh a feed, FireDesk requests the feed you select and may fetch cover images from other HTTPS hosts without cookies or a referrer. Thumbnails are saved with the headlines. A JSON export may contain private links, session URLs, notes and images.
 
 ## About this repository
 
